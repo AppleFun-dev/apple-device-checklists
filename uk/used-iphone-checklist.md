@@ -43,4 +43,4 @@
 - [ ] Мікрофони: запишіть голос у «Диктофоні», потім відео обома камерами. Голос має чутися чітко. [Apple](https://support.apple.com/uk-ua/101600)
 - [ ] Заряджання: огляньте порт на сторонні предмети, кабель — на обриви й погнуті контакти. Стежте за попередженнями про рідину чи непідтримуваний аксесуар. [Apple](https://support.apple.com/uk-ua/108805), [Apple](https://support.apple.com/uk-ua/102643)
 
-[Підготовлено майстрами AppleFun Service (Київ, з 2010 року)](https://service.applefun.com.ua/?utm_source=github&utm_medium=referral&utm_campaign=checklist)
+[Підготовлено майстрами AppleFun Service (Київ)](https://service.applefun.com.ua/?utm_source=github&utm_medium=referral&utm_campaign=checklist)
