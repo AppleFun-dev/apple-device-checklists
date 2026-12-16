@@ -1,4 +1,4 @@
-Українська |
+
 
 # apple-device-checklists
 
